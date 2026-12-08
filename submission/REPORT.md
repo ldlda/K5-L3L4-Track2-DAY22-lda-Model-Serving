@@ -1,6 +1,6 @@
 # LAB 22 · Báo cáo: engine + quant nào cho Trợ lý Vận hành trên máy của chúng tôi?
 
-Nhóm: 1 thành viên (chạy end-to-end trên VPS) · Máy: Oracle Cloud ARM64 VPS (4 vCPU ARM Neoverse-N1, 22 GiB RAM, không GPU, Linux 6.12 aarch64) · Engine + phiên bản: `llama.cpp` `version: 1.1.1-dev` (build 1, commit `b40e0de`, build native từ tag `b13070`, `llama-server` / `llama-bench` / `llama-perplexity`)
+Nhóm: Luong Duc Anh - 2A202603931 · Máy: Oracle Cloud ARM64 VPS (4 vCPU ARM Neoverse-N1, 22 GiB RAM, không GPU, Linux 6.12 aarch64) · Engine + phiên bản: `llama.cpp` `version: 1.1.1-dev` (build 1, commit `b40e0de`, build native từ tag `b13070`, `llama-server` / `llama-bench` / `llama-perplexity`)
 Model: Qwen3-0.6B (chạy tier `smoke` thay cho Qwen3-8B vì VPS chỉ có 4 nhân CPU ARM, không GPU) · Ngày đo: 08/12/2026
 
 ## Khuyến nghị
