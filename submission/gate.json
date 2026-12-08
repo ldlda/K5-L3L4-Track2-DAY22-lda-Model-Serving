@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 88.0,
+ "max_vi_drop_pts": 5.0,
+ "why": "Trợ lý vận hành cần trích đúng mã đơn, biển số và gọi tool chính xác nên phân phối token phải sát bản 16-bit (KLD ≤ 0.05, trùng top-1 ≥ 88%) và không tụt quá 5 điểm % (≤ 1–2/30 câu) trên task tiếng Việt."
 }
