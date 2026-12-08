@@ -1,0 +1,86 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 400' width='760' height='400' font-family='ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='13'>
+<rect width='760' height='400' rx='12' fill='#ffffff' stroke='#d8dee4'/>
+<text x='70' y='28' font-size='15' font-weight='700' fill='#1f2328'>TTFT theo lượt: cùng token, khác thứ tự</text>
+<line x1='70' x2='590' y1='348.0' y2='348.0' stroke='#d8dee4'/><text x='62' y='352.0' text-anchor='end' fill='#57606a'>0</text>
+<line x1='70' x2='590' y1='281.1' y2='281.1' stroke='#d8dee4'/><text x='62' y='285.1' text-anchor='end' fill='#57606a'>20.000</text>
+<line x1='70' x2='590' y1='214.3' y2='214.3' stroke='#d8dee4'/><text x='62' y='218.3' text-anchor='end' fill='#57606a'>40.000</text>
+<line x1='70' x2='590' y1='147.4' y2='147.4' stroke='#d8dee4'/><text x='62' y='151.4' text-anchor='end' fill='#57606a'>60.000</text>
+<line x1='70' x2='590' y1='80.6' y2='80.6' stroke='#d8dee4'/><text x='62' y='84.6' text-anchor='end' fill='#57606a'>80.000</text>
+<text x='42.6' y='366' text-anchor='middle' fill='#57606a'>0</text>
+<text x='111.1' y='366' text-anchor='middle' fill='#57606a'>2.5</text>
+<text x='179.5' y='366' text-anchor='middle' fill='#57606a'>5</text>
+<text x='247.9' y='366' text-anchor='middle' fill='#57606a'>7.5</text>
+<text x='316.3' y='366' text-anchor='middle' fill='#57606a'>10.0</text>
+<text x='384.7' y='366' text-anchor='middle' fill='#57606a'>12.5</text>
+<text x='453.2' y='366' text-anchor='middle' fill='#57606a'>15.0</text>
+<text x='521.6' y='366' text-anchor='middle' fill='#57606a'>17.5</text>
+<text x='590.0' y='366' text-anchor='middle' fill='#57606a'>20.0</text>
+<text x='330.0' y='388' text-anchor='middle' fill='#57606a'>lượt</text>
+<text transform='translate(18 197.0) rotate(-90)' text-anchor='middle' fill='#57606a'>TTFT (ms)</text>
+<path d='M70.0,336.6 L97.4,333.5 L124.7,335.0 L152.1,334.3 L179.5,333.7 L206.8,330.1 L234.2,332.9 L261.6,333.5 L288.9,331.3 L316.3,333.6 L343.7,336.6 L371.1,332.6 L398.4,334.1 L425.8,336.1 L453.2,332.6 L480.5,330.8 L507.9,335.1 L535.3,329.5 L562.6,330.7 L590.0,334.4' fill='none' stroke='#2563eb' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='70.0' cy='336.6' r='3.4' fill='#2563eb'/>
+<circle cx='97.4' cy='333.5' r='3.4' fill='#2563eb'/>
+<circle cx='124.7' cy='335.0' r='3.4' fill='#2563eb'/>
+<circle cx='152.1' cy='334.3' r='3.4' fill='#2563eb'/>
+<circle cx='179.5' cy='333.7' r='3.4' fill='#2563eb'/>
+<circle cx='206.8' cy='330.1' r='3.4' fill='#2563eb'/>
+<circle cx='234.2' cy='332.9' r='3.4' fill='#2563eb'/>
+<circle cx='261.6' cy='333.5' r='3.4' fill='#2563eb'/>
+<circle cx='288.9' cy='331.3' r='3.4' fill='#2563eb'/>
+<circle cx='316.3' cy='333.6' r='3.4' fill='#2563eb'/>
+<circle cx='343.7' cy='336.6' r='3.4' fill='#2563eb'/>
+<circle cx='371.1' cy='332.6' r='3.4' fill='#2563eb'/>
+<circle cx='398.4' cy='334.1' r='3.4' fill='#2563eb'/>
+<circle cx='425.8' cy='336.1' r='3.4' fill='#2563eb'/>
+<circle cx='453.2' cy='332.6' r='3.4' fill='#2563eb'/>
+<circle cx='480.5' cy='330.8' r='3.4' fill='#2563eb'/>
+<circle cx='507.9' cy='335.1' r='3.4' fill='#2563eb'/>
+<circle cx='535.3' cy='329.5' r='3.4' fill='#2563eb'/>
+<circle cx='562.6' cy='330.7' r='3.4' fill='#2563eb'/>
+<circle cx='590.0' cy='334.4' r='3.4' fill='#2563eb'/>
+<line x1='606' x2='628' y1='56' y2='56' stroke='#2563eb' stroke-width='3'/><text x='634' y='60' fill='#1f2328'>A·reuse 0</text>
+<path d='M70.0,222.3 L97.4,199.5 L124.7,213.4 L152.1,222.1 L179.5,216.2 L206.8,199.5 L234.2,68.4 L261.6,210.6 L288.9,205.9 L316.3,201.1 L343.7,122.5 L371.1,212.9 L398.4,236.6 L425.8,238.1 L453.2,235.7 L480.5,228.1 L507.9,235.5 L535.3,241.0 L562.6,253.2 L590.0,252.9' fill='none' stroke='#d97706' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='70.0' cy='222.3' r='3.4' fill='#d97706'/>
+<circle cx='97.4' cy='199.5' r='3.4' fill='#d97706'/>
+<circle cx='124.7' cy='213.4' r='3.4' fill='#d97706'/>
+<circle cx='152.1' cy='222.1' r='3.4' fill='#d97706'/>
+<circle cx='179.5' cy='216.2' r='3.4' fill='#d97706'/>
+<circle cx='206.8' cy='199.5' r='3.4' fill='#d97706'/>
+<circle cx='234.2' cy='68.4' r='3.4' fill='#d97706'/>
+<circle cx='261.6' cy='210.6' r='3.4' fill='#d97706'/>
+<circle cx='288.9' cy='205.9' r='3.4' fill='#d97706'/>
+<circle cx='316.3' cy='201.1' r='3.4' fill='#d97706'/>
+<circle cx='343.7' cy='122.5' r='3.4' fill='#d97706'/>
+<circle cx='371.1' cy='212.9' r='3.4' fill='#d97706'/>
+<circle cx='398.4' cy='236.6' r='3.4' fill='#d97706'/>
+<circle cx='425.8' cy='238.1' r='3.4' fill='#d97706'/>
+<circle cx='453.2' cy='235.7' r='3.4' fill='#d97706'/>
+<circle cx='480.5' cy='228.1' r='3.4' fill='#d97706'/>
+<circle cx='507.9' cy='235.5' r='3.4' fill='#d97706'/>
+<circle cx='535.3' cy='241.0' r='3.4' fill='#d97706'/>
+<circle cx='562.6' cy='253.2' r='3.4' fill='#d97706'/>
+<circle cx='590.0' cy='252.9' r='3.4' fill='#d97706'/>
+<line x1='606' x2='628' y1='78' y2='78' stroke='#d97706' stroke-width='3'/><text x='634' y='82' fill='#1f2328'>B·reuse 0</text>
+<path d='M70.0,243.2 L97.4,254.2 L124.7,250.3 L152.1,254.0 L179.5,247.5 L206.8,254.5 L234.2,255.2 L261.6,254.0 L288.9,243.8 L316.3,255.6 L343.7,253.4 L371.1,253.4 L398.4,253.3 L425.8,249.8 L453.2,254.1 L480.5,251.9 L507.9,254.1 L535.3,244.6 L562.6,241.1 L590.0,254.3' fill='none' stroke='#0f766e' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='70.0' cy='243.2' r='3.4' fill='#0f766e'/>
+<circle cx='97.4' cy='254.2' r='3.4' fill='#0f766e'/>
+<circle cx='124.7' cy='250.3' r='3.4' fill='#0f766e'/>
+<circle cx='152.1' cy='254.0' r='3.4' fill='#0f766e'/>
+<circle cx='179.5' cy='247.5' r='3.4' fill='#0f766e'/>
+<circle cx='206.8' cy='254.5' r='3.4' fill='#0f766e'/>
+<circle cx='234.2' cy='255.2' r='3.4' fill='#0f766e'/>
+<circle cx='261.6' cy='254.0' r='3.4' fill='#0f766e'/>
+<circle cx='288.9' cy='243.8' r='3.4' fill='#0f766e'/>
+<circle cx='316.3' cy='255.6' r='3.4' fill='#0f766e'/>
+<circle cx='343.7' cy='253.4' r='3.4' fill='#0f766e'/>
+<circle cx='371.1' cy='253.4' r='3.4' fill='#0f766e'/>
+<circle cx='398.4' cy='253.3' r='3.4' fill='#0f766e'/>
+<circle cx='425.8' cy='249.8' r='3.4' fill='#0f766e'/>
+<circle cx='453.2' cy='254.1' r='3.4' fill='#0f766e'/>
+<circle cx='480.5' cy='251.9' r='3.4' fill='#0f766e'/>
+<circle cx='507.9' cy='254.1' r='3.4' fill='#0f766e'/>
+<circle cx='535.3' cy='244.6' r='3.4' fill='#0f766e'/>
+<circle cx='562.6' cy='241.1' r='3.4' fill='#0f766e'/>
+<circle cx='590.0' cy='254.3' r='3.4' fill='#0f766e'/>
+<line x1='606' x2='628' y1='100' y2='100' stroke='#0f766e' stroke-width='3'/><text x='634' y='104' fill='#1f2328'>B·reuse 256</text>
+</svg>
